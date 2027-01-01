@@ -131,6 +131,7 @@ Also, obviously, don't upload your generated private keys to GitHub.
 
 ```text
 microDih-Unlock/
+├── .gitignore
 ├── LICENSE
 ├── README.md
 ├── root.sh
