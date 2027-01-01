@@ -1,0 +1,14 @@
+# microDih generated files
+work/
+cert-backups/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs / temporary files
+*.log
+*.tmp
