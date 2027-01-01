@@ -53,9 +53,10 @@ private key.
 ## Layout
 
 ```text
-microDih Unlock/
-├── root.sh
+microDih-Unlock/
+├── LICENSE
 ├── README.md
+├── root.sh
 └── scripts/
     └── helper and diagnostic scripts
 ```
